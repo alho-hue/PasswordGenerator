@@ -1,0 +1,13 @@
+# Dependencies for Password Generator
+# No external dependencies required - uses only Python standard library
+
+# Python 3.6+ required
+# Built-in modules used:
+# - tkinter
+# - random  
+# - time
+# - string
+# - hashlib
+# - re
+
+# This app uses only Python standard library - no pip install needed!
