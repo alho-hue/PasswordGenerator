@@ -1,111 +1,73 @@
-# 🎮 CYBER-PASS GENERATOR
+# 🔐 Password Generator
 
 [![Python Version](https://img.shields.io/badge/python-3.6%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![GitHub](https://img.shields.io/badge/GitHub-Alho--hue-lightgrey.svg)](https://github.com/alho-hue)
 
-> **Un générateur de mots de passe sécurisés avec interface style HACKER/DARK/GAMING**
+> A secure password generator with a clean, minimal desktop interface.
 
-## ✨ FEATURES CYBER
+## ✨ Features
 
-- 🎮 **Interface style hacker** avec thème dark/cyber
-- 🔐 **Génération ultra-sécurisée** avec algorithme cryptographique
-- 🛡️ **Analyse de sécurité en temps réel** avec 5 niveaux
-- ⚡ **Options avancées** : Majuscules, Chiffres, Symboles
-- 📊 **Feedback visuel cyber** avec couleurs dynamiques
-- 🚀 **Génération rapide** avec animation style terminal
-- 📋 **Copie instantanée** dans le presse-papier
-- 🔒 **Zero dépendance** - 100% Python standard
+- 🎨 **Clean, minimal UI** — light theme, simple and modern
+- 🔐 **Secure generation** with cryptographic-grade randomness
+- 🛡️ **Real-time security analysis** with 5 strength levels
+- ⚙️ **Flexible options**: uppercase, digits, symbols, custom length (8–50)
+- 📋 **One-click copy** to clipboard
+- 🚀 **Fast generation**
+- 🔒 **Zero dependencies** — 100% Python standard library
 
-## 🚀 Installation et Lancement
+## 🚀 Installation & Usage
 
-### Prérequis
-- **Python 3.6** ou version ultérieure 
+### Requirements
+- **Python 3.6** or later
 
----
+### Run
 
-## 🛠️ Installation
-
-### 1️⃣ Lancement direct
 ```bash
-# Clonez ou téléchargez les fichiers
-git clone <repository-url>
+git clone https://github.com/alho-hue/PasswordGenerator.git
 cd PasswordGenerator
-
-# Lancez l'application
 python main.py
-
 ```
 
-### 2️⃣ Exécutable (Optionnel)
+No installation needed — the app uses only the Python standard library.
+
+### Optional: build an executable
+
 ```bash
-# Créer un exécutable avec PyInstaller
 pip install pyinstaller
 pyinstaller --onefile --windowed --name="PasswordGenerator" main.py
-# Le fichier exécutable sera dans le dossier dist/
-
----
-
-## 🚀 Utilisation
-
-### 🔹 Exécution directe
-```bash
-python main.py
+# The executable will be in the dist/ folder
 ```
 
-Le mot de passe sera généré et affiché dans la console.
-
-### 🔹 Exemple de résultat :
-```
-Usage	     Longueur	       Options Résultat                  type
-
-Basique	        8	             Minuscules	                  kxdmbq00yt
-
-Standard	    12	          Majuscules + Chiffres	          pK9mX2qR8sT
-
-Sécurisé	    16	           Toutes options	             gH5#mK9@qR2$sT8&
-
-Maximum	        50	          Toutes options	        aB3$dE6&hJ9*mN2@pQ5#rS8%vU1...
-
-```
-
----
-
-## 🧩 Structure du projet
+## 🧩 Project structure
 
 ```
 PasswordGenerator/
-├── 📄 main.py              # Point d'entrée principal
-├── 📄 display.py           # Interface graphique Tkinter
-├── 📄 generate.py          # Moteur de génération
-├── 📄 security.py          # Analyseur de sécurité
-├── 📄 seed.py             # Gestionnaire de seeds aléatoires
-├── 📄 README.md           # Documentation
-└── 📄 LICENSE             # Licence MIT
+├── 📄 main.py        # Entry point
+├── 📄 display.py     # Tkinter graphical interface
+├── 📄 generate.py    # Password generation engine
+├── 📄 security.py    # Password strength analyzer
+├── 📄 .gitignore     # Git ignore rules
+├── 📄 README.md      # Documentation
+└── 📄 LICENSE        # MIT License
 ```
 
----
-
-## 🧰 Technologies utilisées
+## 🧰 Tech stack
 
 - 🐍 Python 3.x
-- 📦 Bibliothèques standard (`random`, `string`)
-- 🖥️ Interface console simple (CLI)
+- 🖥️ Tkinter (standard library)
+- 🔐 `secrets` module for cryptographically secure generation
 
----
-
-## 👨‍💻 Auteur
+## 👨‍💻 Author
 
 **Alhousseyni Diallo**  
-📧 Contact : [alhousseynid504@gmail.com]  
-🌐 GitHub : [https://github.com/Alho-hue](https://github.com/Alho-hue)
+📧 Contact: [alhousseynid504@gmail.com](mailto:alhousseynid504@gmail.com)  
+🌐 GitHub: [https://github.com/Alho-hue](https://github.com/Alho-hue)
+
+## ⚖️ License
+
+This project is distributed under the MIT License — you are free to reuse, modify, and share it.
 
 ---
 
-## ⚖️ Licence
-
-Ce projet est distribué sous la licence MIT — vous êtes libre de le réutiliser, le modifier et le partager.
-
----
-
-⭐ **Si ce projet vous est utile, pensez à lui mettre une star sur GitHub !**
+⭐ **If you find this project useful, consider giving it a star on GitHub!**
